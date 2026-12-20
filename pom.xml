@@ -40,5 +40,12 @@
             </plugin>
         </plugins>
     </build>
+    <distributionManagement>
+        <repository>
+            <id>nexus-releases</id> <!-- Match this ID with the settings.xml -->
+            <url>http://54.236.34.148:8081/repository/java-pacaakge/</url>
+        </repository>
+    </distributionManagement>
 </project>
+
 
